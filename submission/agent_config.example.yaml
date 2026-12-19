@@ -1,0 +1,25 @@
+# Copy this file to agent_config.yaml and paste the values from Band (app.band.ai).
+# NEVER commit agent_config.yaml — it is ignored by .gitignore.
+
+room:
+  room_id: "YOUR_BAND_ROOM_ID"
+
+planner:
+  agent_id: "YOUR_PLANNER_AGENT_ID"
+  api_key: "YOUR_PLANNER_API_KEY"
+
+builder:
+  agent_id: "YOUR_BUILDER_AGENT_ID"
+  api_key: "YOUR_BUILDER_API_KEY"
+
+tester:
+  agent_id: "YOUR_TESTER_AGENT_ID"
+  api_key: "YOUR_TESTER_API_KEY"
+
+checker:
+  agent_id: "YOUR_CHECKER_AGENT_ID"
+  api_key: "YOUR_CHECKER_API_KEY"
+
+driver:
+  agent_id: "YOUR_DRIVER_AGENT_ID"
+  api_key: "YOUR_DRIVER_API_KEY"

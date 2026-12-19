@@ -1,0 +1,19 @@
+# Paste the values from the Band web app (app.band.ai) between the quotes.
+# This file holds API keys. It is listed in .gitignore, so keep it out of git.
+planner:
+  agent_id: "acff672b-0eb5-44ec-878e-23f3cbc031cf"
+  api_key: "band_a_1797186647_rnjO9-7cXHJQy923tXJZuQGVz_0CYLnp"
+builder:
+  agent_id: "d49ee8c6-b11f-4a15-a264-8ec4892478f8"
+  api_key: "band_a_1797186756_C_K00JcqXFdS4IoCgN4AvQm6efjQMjO3"
+checker:
+  agent_id: "7a132f1c-6c19-4811-8901-ec352ccf2a13"
+  api_key: "band_a_1797187135_nowYa-60ayIjh-1TkxBpECZtr_DQDE1M"
+driver:
+  agent_id: "a54ef05d-c8b7-4d76-932f-eebf13335bcc"
+  api_key: "band_a_1797187199_01XX8U8TUHkdi_fDrxhezM4L2TarkiSV"
+room:
+  room_id: "bd6e41e9-ca6e-4cfb-8b4d-8b5fba992b40"
+tester:
+  agent_id: "d3a89263-7ea9-491f-9d5d-11f66c9afd16"
+  api_key: "band_a_1797275810_QlxnxNI43iXy1QLyFpo1u0q9vFyenUCp"

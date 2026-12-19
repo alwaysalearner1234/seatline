@@ -1,0 +1,6 @@
+{
+  "name": "Dark Factory Submission Pack",
+  "description": "Push-ready Starfield Labs Dark Factory Hackathon submission repository, mandate templates, and ZIP packager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

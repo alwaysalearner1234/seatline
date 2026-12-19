@@ -1,0 +1,3 @@
+band-sdk[langgraph,acp]==9.1.0
+# band-sdk 9.1.0's own lockfile uses this version. 1.1.0 removed acp.text_block, which the SDK imports.
+agent-client-protocol==0.12.1

@@ -1,0 +1,13 @@
+# Holds the API keys of the Band agents. Never commit it.
+agent_config.yaml
+.env
+.env.*
+!.env.example
+
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Per-room working folders that kiro-cli and Tester Agent create at runtime.
+.band-workspaces/

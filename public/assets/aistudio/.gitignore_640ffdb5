@@ -1,0 +1,8 @@
+# Holds the API keys of the four agents. Never commit it.
+agent_config.yaml
+
+.venv/
+__pycache__/
+
+# Per-room working folders that the Kiro planner's kiro-cli processes run in.
+.band-workspaces/
