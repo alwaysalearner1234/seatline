@@ -61,8 +61,8 @@ export const DEFAULT_RUN_METRICS: RunMetrics = {
   title: 'Autonomous Band Dark Factory with Kiro Seats & AST-Gated Test Loop',
   summary:
     'An autonomous multi-agent coding factory in Band running three Kiro ACP seats (Planner, Builder, Checker) plus a deterministic AST-gated Tester seat. From one tagged job, agents plan, build, execute isolated unittest suites, and fix bugs across up to 3 rounds with zero human steering.',
-  repoUrl: '',
-  videoUrl: '',
+  repoUrl: 'https://github.com/alwaysalearner1234/seatline',
+  videoUrl: 'https://youtu.be/Jq4Zo7I9sEs',
   finalStage: '',
   totalRuns: '',
   wallTime: '',

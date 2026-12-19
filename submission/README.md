@@ -2,6 +2,10 @@
 
 An autonomous multi-agent coding factory built for the **Starfield Labs Dark Factory Hackathon** using **Band** (`band-sdk` + Band Desktop) and **Kiro** (`kiro-cli` ACP v3, `minimax-m2.5`).
 
+**Repository:** https://github.com/alwaysalearner1234/seatline  
+**Demo Video:** https://youtu.be/Jq4Zo7I9sEs  
+**Presentation:** [`presentation.pdf`](presentation.pdf)
+
 Post one tagged job into a Band room and five agents take over with zero human steering: **Planner** decomposes the work, **Builder** writes Python code and `unittest` tests, **Tester** statically validates and runs those tests in isolation, **Checker** reviews the build against the plan and triggers up to two fix rounds, and **Driver** closes the stage on `Pass` or `Fail`.
 
 ---

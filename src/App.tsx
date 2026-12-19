@@ -141,7 +141,14 @@ export default function App() {
   const [metrics, setMetrics] = useState<RunMetrics>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_METRICS);
-      return saved ? { ...DEFAULT_RUN_METRICS, ...JSON.parse(saved) } : DEFAULT_RUN_METRICS;
+      if (!saved) return DEFAULT_RUN_METRICS;
+      const parsed = JSON.parse(saved) as Partial<RunMetrics>;
+      return {
+        ...DEFAULT_RUN_METRICS,
+        ...parsed,
+        repoUrl: parsed.repoUrl?.trim() ? parsed.repoUrl : DEFAULT_RUN_METRICS.repoUrl,
+        videoUrl: parsed.videoUrl?.trim() ? parsed.videoUrl : DEFAULT_RUN_METRICS.videoUrl,
+      };
     } catch {
       return DEFAULT_RUN_METRICS;
     }
