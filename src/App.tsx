@@ -62,7 +62,7 @@ const CHECKLIST_ITEMS: ChecklistItem[] = [
   },
   {
     id: 'docs',
-    label: 'README.md, FACTORY.md, SUBMISSION_CHECKLIST.md, and stage-1/RUN.md',
+    label: 'README.md, FACTORY.md, presentation.pdf, and stage-1/RUN.md',
     detail: 'Structured around the Starfield Labs Dark Factory Hackathon submission schema with zero fabricated run numbers.',
     category: 'Ready in Pack',
   },

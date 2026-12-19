@@ -3,7 +3,6 @@ import agentConfigExample from '../submission/agent_config.example.yaml?raw';
 import requirementsTxt from '../submission/requirements.txt?raw';
 import readmeMd from '../submission/README.md?raw';
 import factoryMd from '../submission/FACTORY.md?raw';
-import checklistMd from '../submission/SUBMISSION_CHECKLIST.md?raw';
 import plannerMandate from '../submission/mandates/planner.md?raw';
 import builderMandate from '../submission/mandates/builder.md?raw';
 import checkerMandate from '../submission/mandates/checker.md?raw';
@@ -141,34 +140,6 @@ export function renderFactoryMd(m: RunMetrics, hasRoomJson: boolean, hasUsageJso
   return md;
 }
 
-export function renderChecklistMd(m: RunMetrics): string {
-  let md = checklistMd;
-  if (m.title.trim()) {
-    md = md.replace(
-      'Autonomous Band Dark Factory with Kiro Seats & AST-Gated Test Loop',
-      m.title.trim()
-    );
-    md = md.replace('*(66 / 80 characters)*', `*(${m.title.trim().length} / 80 characters)*`);
-  }
-  if (m.summary.trim()) {
-    md = md.replace(
-      'An autonomous multi-agent coding factory in Band running three Kiro ACP seats (Planner, Builder, Checker) plus a deterministic AST-gated Tester seat. From one tagged job, agents plan, build, execute isolated unittest suites, and fix bugs across up to 3 rounds with zero human steering.',
-      m.summary.trim()
-    );
-    md = md.replace('*(279 / 280 characters)*', `*(${m.summary.trim().length} / 280 characters)*`);
-  }
-  if (m.repoUrl.trim()) {
-    md = md.replace('https://github.com/<your-username>/<your-repo>.git', m.repoUrl.trim());
-  }
-  if (m.videoUrl.trim()) {
-    md = md.replace(
-      '## 4. Demo Video Script (YouTube, ≤ 5 minutes)',
-      `## 4. Demo Video Script (YouTube, ≤ 5 minutes)\n\n- **Video Link**: ${m.videoUrl.trim()}`
-    );
-  }
-  return md;
-}
-
 export function buildPackFiles(m: RunMetrics, hasRoomJson: boolean, hasUsageJson: boolean): PackFile[] {
   return [
     {
@@ -184,13 +155,6 @@ export function buildPackFiles(m: RunMetrics, hasRoomJson: boolean, hasUsageJson
       description: 'Architecture, seat roster, guardrails, cost accounting, and defects caught.',
       content: renderFactoryMd(m, hasRoomJson, hasUsageJson),
       status: m.finalStage.trim() && m.totalTokens.trim() && m.totalSpend.trim() ? 'Ready' : 'Template',
-    },
-    {
-      path: 'SUBMISSION_CHECKLIST.md',
-      group: 'Docs & Config',
-      description: 'Form copy, pre-push security checks, demo video script, and PDF deck outline.',
-      content: renderChecklistMd(m),
-      status: 'Ready',
     },
     {
       path: 'agent_config.example.yaml',
